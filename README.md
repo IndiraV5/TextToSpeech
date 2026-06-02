@@ -12,6 +12,8 @@ A serverless Text-to-Speech application built using AWS services. Users can subm
 ## Architecture
 User → Lambda → Amazon Polly → S3 → Audio File
 
+![Architecture_diagram](https://github.com/IndiraV5/TextToSpeech/blob/main/Architecture_diagram.png)
+
 ## Features
 - Convert text to speech
 - Generate MP3 audio
@@ -23,5 +25,3 @@ User → Lambda → Amazon Polly → S3 → Audio File
 - PDF upload support
 - Multiple voice options
 - Frontend dashboard
-
-## Screenshots
